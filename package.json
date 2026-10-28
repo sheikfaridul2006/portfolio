@@ -1,0 +1,19 @@
+{
+  "name": "sheik-faridul-portfolio",
+  "version": "1.0.0",
+  "description": "Production-quality cinematic futuristic developer portfolio for Sheik Faridul built with HTML5, CSS3, and modern JavaScript.",
+  "scripts": {
+    "start": "npx serve . -l 3000",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "flutter",
+    "react",
+    "node",
+    "sheik-faridul"
+  ],
+  "author": "Sheik Faridul",
+  "license": "MIT"
+}

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheik Faridul M - Professional Resume / Curriculum Vitae</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+    
+    :root {
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --bg-page: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      padding: 2.5rem 1rem;
+      line-height: 1.6;
+    }
+    
+    .resume-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 3rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border: 1px solid var(--border);
+    }
+    
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 1.75rem;
+    }
+    
+    .header-info h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.5px;
+    }
+    
+    .header-info .title {
+      font-size: 1.15rem;
+      color: var(--primary);
+      font-weight: 700;
+      margin-top: 0.25rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    
+    .contact-links a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    
+    .print-actions {
+      display: flex;
+      gap: 0.75rem;
+    }
+    
+    .btn {
+      padding: 0.55rem 1.1rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+    
+    .btn-secondary {
+      background: #f1f5f9;
+      color: #334155;
+    }
+    .btn-secondary:hover {
+      background: #e2e8f0;
+    }
+    
+    .section {
+      margin-bottom: 1.75rem;
+    }
+    
+    .section-title {
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+    
+    .item {
+      margin-bottom: 1.25rem;
+    }
+    
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.25rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    
+    .item-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #1e293b;
+    }
+    
+    .item-sub {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    
+    .item-date {
+      color: #64748b;
+      font-size: 0.85rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+    }
+    
+    .item-desc {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-top: 0.35rem;
+    }
+    
+    .item-desc ul {
+      padding-left: 1.25rem;
+      margin-top: 0.3rem;
+    }
+    
+    .item-desc li {
+      margin-bottom: 0.25rem;
+    }
+    
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    
+    .skill-category {
+      background: #f8fafc;
+      padding: 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    
+    .skill-cat-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #0f172a;
+      margin-bottom: 0.5rem;
+    }
+    
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    
+    .skill-pill {
+      font-size: 0.8rem;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-weight: 500;
+      color: #334155;
+    }
+
+    .meta-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .meta-list li strong {
+      color: #1e293b;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .resume-container {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+      }
+      .print-actions {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume-container">
+    <header class="header">
+      <div class="header-info">
+        <h1>SHEIK FARIDUL M</h1>
+        <div class="title">FULL STACK &amp; FLUTTER DEVELOPER</div>
+        <div class="contact-links">
+          <span>📍 Coimbatore, Tamil Nadu</span>
+          <span>📞 +91 9791816685</span>
+          <span>📧 <a href="mailto:farithibrahim2006@gmail.com">farithibrahim2006@gmail.com</a></span>
+          <span>💻 <a href="https://github.com/sheikfaridul2006" target="_blank">github.com/sheikfaridul2006</a></span>
+        </div>
+      </div>
+      <div class="print-actions">
+        <button class="btn btn-primary" onclick="window.print()">🖨️ Print / Save PDF</button>
+        <button class="btn btn-secondary" onclick="window.close()">✕ Close</button>
+      </div>
+    </header>
+
+    <!-- CAREER OBJECTIVE -->
+    <section class="section">
+      <h2 class="section-title">Career Objective</h2>
+      <p class="item-desc">
+        Aspiring Full Stack and Flutter Developer with hands-on experience in building responsive web and mobile applications. Seeking an opportunity to apply technical skills, solve real world problems, and grow as a software professional.
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section">
+      <h2 class="section-title">Projects</h2>
+      
+      <!-- Project 1 -->
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">ZYVA Connect — Student Job Connecting Platform</span>
+            <span class="item-sub"> | <a href="https://github.com/sheikfaridul2006/zyva-app" target="_blank">GitHub Repo ↗</a></span>
+          </div>
+          <span class="item-date">Feb 2026 – Mar 2026</span>
+        </div>
+        <div class="item-desc">
+          <strong>Tech:</strong> React.js, Node.js, MySQL<br>
+          • Developed a comprehensive job marketplace platform connecting college students with part-time gig opportunities through role-based authentication, job posting workflows, and real-time application tracking.
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Elite Sponsorship Platform</span>
+            <span class="item-sub"> | Lead Developer | <a href="https://github.com/sheikfaridul2006/crew-connect-360-backend" target="_blank">GitHub Repo ↗</a></span>
+          </div>
+          <span class="item-date">Jan 2026 – Feb 2026</span>
+        </div>
+        <div class="item-desc">
+          <strong>Tech:</strong> Flutter, Spring Boot<br>
+          • Built an innovative sponsorship platform enabling student developers and corporate/alumni sponsors to collaborate through structured proposal submissions, milestone disbursements, and project management features.
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">E-Commerce Plant Website</span>
+            <span class="item-sub"> | <a href="https://github.com/sheikfaridul2006/e--commerce-plant-shop" target="_blank">GitHub Repo ↗</a></span>
+          </div>
+          <span class="item-date">Nov 2025 – Dec 2025</span>
+        </div>
+        <div class="item-desc">
+          <strong>Tech:</strong> HTML5, CSS3, JavaScript<br>
+          • Designed and developed a fully responsive e-commerce website with interactive product catalogs, cart management, search filtering, and user-friendly mobile navigation.
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">KAIRA — Smart Companion &amp; Lifestyle App</span>
+            <span class="item-sub"> | <a href="https://github.com/sheikfaridul2006/e--commerce-plant-shop" target="_blank">GitHub Repo ↗</a></span>
+          </div>
+          <span class="item-date">Flutter &amp; Dart Mobile Architecture</span>
+        </div>
+        <div class="item-desc">
+          <strong>Tech:</strong> Flutter, Dart, Node.js, SQLite<br>
+          • Built a 60 FPS cross-platform mobile assistant application utilizing clean architecture and offline-first cache synchronization.
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-cat-title">Frontend Development</div>
+          <div class="skill-tags">
+            <span class="skill-pill">React.js</span>
+            <span class="skill-pill">Flutter</span>
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">JavaScript (ES6+)</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-title">Backend Development</div>
+          <div class="skill-tags">
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">Spring Boot</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-title">Database &amp; Tools</div>
+          <div class="skill-tags">
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+            <span class="skill-pill">Android Studio</span>
+            <span class="skill-pill">Canva</span>
+            <span class="skill-pill">Postman</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-title">Soft Skills</div>
+          <div class="skill-tags">
+            <span class="skill-pill">Leadership</span>
+            <span class="skill-pill">Problem Solving</span>
+            <span class="skill-pill">Teamwork</span>
+            <span class="skill-pill">Communication</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section">
+      <h2 class="section-title">Achievements</h2>
+      <ul class="meta-list">
+        <li>🏆 <strong>Winner, AURA 2026</strong> – Adithya Institute of Technology, Coimbatore</li>
+        <li>⚡ <strong>Participant, Hack with GDG S3</strong> – KSR Engineering College</li>
+      </ul>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section">
+      <h2 class="section-title">Certifications</h2>
+      <ul class="meta-list">
+        <li>📜 <strong>Frontend Development (HTML &amp; CSS)</strong> – Coursera</li>
+        <li>📜 <strong>Frontend Development Program</strong> – Code Alpha</li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Bachelor of Computer Applications (BCA)</span>
+            <span class="item-sub"> | Rathinam College of Arts &amp; Science, Coimbatore</span>
+          </div>
+          <span class="item-date">2024 – 2027</span>
+        </div>
+        <div class="item-desc"><strong>CGPA:</strong> 7.63 / 10.0</div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Higher Secondary Certificate (HSC)</span>
+            <span class="item-sub"> | S.E.S Matric Higher Secondary School</span>
+          </div>
+          <span class="item-date">2024</span>
+        </div>
+        <div class="item-desc"><strong>Score:</strong> 83.5%</div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Secondary School Leaving Certificate (SSLC)</span>
+            <span class="item-sub"> | S.E.S Matric Higher Secondary School</span>
+          </div>
+          <span class="item-date">2022</span>
+        </div>
+        <div class="item-desc"><strong>Score:</strong> 80%</div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="section">
+      <h2 class="section-title">Languages</h2>
+      <p class="item-desc">
+        • <strong>English:</strong> Read, Write, Speak &nbsp;|&nbsp;
+        • <strong>Tamil:</strong> Read, Write, Speak &nbsp;|&nbsp;
+        • <strong>Hindi:</strong> Speak
+      </p>
+    </section>
+  </div>
+
+</body>
+</html>
